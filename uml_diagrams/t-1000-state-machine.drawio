@@ -1,0 +1,238 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Ioge_Y_FpzekSFXA36L5">
+    <mxGraphModel dx="2607" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" plantUmlData="{&#xa;  &quot;data&quot;: &quot;@startuml\n[*] --&gt; SEARCH\nSEARCH --&gt; PURSUE : John visible\nSEARCH --&gt; AMBUSH_ROUTE : John unseen &gt; 25 steps\nAMBUSH_ROUTE --&gt; AMBUSH_WAIT : reached ambush cell near safe zone\nAMBUSH_WAIT --&gt; PURSUE : John visible\nPURSUE --&gt; ATTACK_JOHN : John adjacent\nPURSUE --&gt; FLANK : no progress over 8 steps\\nand T-800 near John\nFLANK --&gt; PURSUE : flank timer (12 steps) expires\nPURSUE --&gt; HUNT_LAST_SEEN : John lost\nHUNT_LAST_SEEN --&gt; SEARCH : last seen position reached\nPURSUE --&gt; FIGHT_T800 : T-800 adjacent, John &gt; 3 away\nFIGHT_T800 --&gt; PURSUE\nPURSUE --&gt; RETREAT : health &lt; 35 and T-800 within 6\nRETREAT --&gt; SEARCH : health recovered\nATTACK_JOHN --&gt; [*] : John eliminated\n@enduml&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="Krm4_EcxOV7AacwgtpUR-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="s_0" plantUmlBaseStyle="ellipse;fillColor=#222222;strokeColor=#222222;" plantUmlBaseValue="" id="Krm4_EcxOV7AacwgtpUR-2">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="ellipse;fillColor=#222222;strokeColor=#222222;" vertex="1">
+            <mxGeometry height="20" width="20" x="605.65" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SEARCH" plantUmlId="s_1" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="SEARCH" id="Krm4_EcxOV7AacwgtpUR-3">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="74" x="578.65" y="111" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="PURSUE" plantUmlId="s_2" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="PURSUE" id="Krm4_EcxOV7AacwgtpUR-4">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="72" x="468.63" y="621.2" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="AMBUSH_ROUTE" plantUmlId="s_3" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="AMBUSH_ROUTE" id="Krm4_EcxOV7AacwgtpUR-5">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="131" x="523.31" y="315.06" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="AMBUSH_WAIT" plantUmlId="s_4" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="AMBUSH_WAIT" id="Krm4_EcxOV7AacwgtpUR-6">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="119" x="459.69" y="457.3" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="ATTACK_JOHN" plantUmlId="s_5" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="ATTACK_JOHN" id="Krm4_EcxOV7AacwgtpUR-7">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="119" x="45.269999999999996" y="911.58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="FLANK" plantUmlId="s_6" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="FLANK" id="Krm4_EcxOV7AacwgtpUR-8">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="65" x="385.32" y="911.58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="HUNT_LAST_SEEN" plantUmlId="s_7" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="HUNT_LAST_SEEN" id="Krm4_EcxOV7AacwgtpUR-9">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="140" x="737.96" y="911.58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="FIGHT_T800" plantUmlId="s_8" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="FIGHT_T800" id="Krm4_EcxOV7AacwgtpUR-10">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="104" x="485.32" y="911.58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="RETREAT" plantUmlId="s_9" plantUmlBaseStyle="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" plantUmlBaseValue="RETREAT" id="Krm4_EcxOV7AacwgtpUR-11">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="swimlane;collapsible=0;startSize=26;whiteSpace=wrap;align=center;html=1;fontSize=14;fontStyle=0;rounded=1;absoluteArcSize=1;arcSize=25;fillColor=#F1F1F1;swimlaneFillColor=#F1F1F1;strokeColor=#181818;strokeWidth=0.5;" vertex="1">
+            <mxGeometry height="50" width="81" x="1014.51" y="911.58" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="s_10" plantUmlBaseStyle="shape=endState;fillColor=#222222;strokeColor=#222222;" plantUmlBaseValue="" id="Krm4_EcxOV7AacwgtpUR-12">
+          <mxCell parent="Krm4_EcxOV7AacwgtpUR-1" style="shape=endState;fillColor=#222222;strokeColor=#222222;" vertex="1">
+            <mxGeometry height="24" width="24" x="92.27" y="1053.1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="t_11" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Krm4_EcxOV7AacwgtpUR-13">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-2" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-3">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="John visible" plantUmlId="t_12" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="John visible" id="Krm4_EcxOV7AacwgtpUR-14">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-3" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="1" y="56" as="offset" />
+              <Array as="points">
+                <mxPoint x="426.34999999999997" y="277.06" />
+                <mxPoint x="426.34999999999997" y="340.06" />
+                <mxPoint x="426.34999999999997" y="411.3" />
+                <mxPoint x="426.34999999999997" y="482.3" />
+                <mxPoint x="426.34999999999997" y="567.73" />
+              </Array>
+              <mxPoint x="593.4499999999999" y="161" as="sourcePoint" />
+              <mxPoint x="492.63" y="621.2" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="John unseen &gt; 25 steps" plantUmlId="t_13" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="John unseen &gt; 25 steps" id="Krm4_EcxOV7AacwgtpUR-15">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-3" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-5">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-4" y="39" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="reached ambush cell near safe zone" plantUmlId="t_14" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="reached ambush cell near safe zone" id="Krm4_EcxOV7AacwgtpUR-16">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-5" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-6">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="5" y="15" as="offset" />
+              <Array as="points">
+                <mxPoint x="519.19" y="411.3" />
+              </Array>
+              <mxPoint x="588.81" y="365.06" as="sourcePoint" />
+              <mxPoint x="519.19" y="457.3" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="John visible" plantUmlId="t_15" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="John visible" id="Krm4_EcxOV7AacwgtpUR-17">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-6" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="1" y="3" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="John adjacent" plantUmlId="t_16" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="John adjacent" id="Krm4_EcxOV7AacwgtpUR-18">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-4" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-7">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-119" y="66" as="offset" />
+              <Array as="points">
+                <mxPoint x="30" y="813.25" />
+              </Array>
+              <mxPoint x="477.63" y="671.2" as="sourcePoint" />
+              <mxPoint x="104.77" y="911.58" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="no progress over 8 steps&#xa;and T-800 near John" plantUmlId="t_17" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="no progress over 8 steps&#xa;and T-800 near John" id="Krm4_EcxOV7AacwgtpUR-19">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-4" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="50" y="36" as="offset" />
+              <Array as="points">
+                <mxPoint x="200.48000000000002" y="805.65" />
+              </Array>
+              <mxPoint x="486.63" y="671.2" as="sourcePoint" />
+              <mxPoint x="406.99" y="911.58" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="flank timer (12 steps) expires" plantUmlId="t_18" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="flank timer (12 steps) expires" id="Krm4_EcxOV7AacwgtpUR-20">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-8" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="78" y="38" as="offset" />
+              <Array as="points">
+                <mxPoint x="381.57" y="813.25" />
+              </Array>
+              <mxPoint x="428.65" y="911.58" as="sourcePoint" />
+              <mxPoint x="495.63" y="671.2" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="John lost" plantUmlId="t_19" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="John lost" id="Krm4_EcxOV7AacwgtpUR-21">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-4" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-9">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="64" y="50" as="offset" />
+              <Array as="points">
+                <mxPoint x="755.28" y="813.25" />
+              </Array>
+              <mxPoint x="522.63" y="671.2" as="sourcePoint" />
+              <mxPoint x="784.63" y="911.58" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="last seen position reached" plantUmlId="t_20" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="last seen position reached" id="Krm4_EcxOV7AacwgtpUR-22">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-9" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-3">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-9" y="-27" as="offset" />
+              <Array as="points">
+                <mxPoint x="831.29" y="821.25" />
+                <mxPoint x="831.29" y="646.2" />
+                <mxPoint x="831.29" y="567.73" />
+                <mxPoint x="775.67" y="474.3" />
+                <mxPoint x="775.67" y="419.3" />
+                <mxPoint x="775.67" y="340.06" />
+                <mxPoint x="775.67" y="277.06" />
+              </Array>
+              <mxPoint x="831.29" y="911.58" as="sourcePoint" />
+              <mxPoint x="623.05" y="161" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="T-800 adjacent, John &gt; 3 away" plantUmlId="t_21" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="T-800 adjacent, John &gt; 3 away" id="Krm4_EcxOV7AacwgtpUR-23">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-4" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-10">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="102" y="30" as="offset" />
+              <Array as="points">
+                <mxPoint x="519.99" y="813.25" />
+              </Array>
+              <mxPoint x="504.63" y="671.2" as="sourcePoint" />
+              <mxPoint x="519.99" y="911.58" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="t_22" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="" id="Krm4_EcxOV7AacwgtpUR-24">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-10" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-4">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="733.78" y="820.75" />
+              </Array>
+              <mxPoint x="554.65" y="911.58" as="sourcePoint" />
+              <mxPoint x="513.63" y="671.2" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="health &lt; 35 and T-800 within 6" plantUmlId="t_23" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="health &lt; 35 and T-800 within 6" id="Krm4_EcxOV7AacwgtpUR-25">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-4" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-11">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="178" y="31" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="health recovered" plantUmlId="t_24" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="health recovered" id="Krm4_EcxOV7AacwgtpUR-26">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-11" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;labelPosition=right;align=left;curved=1;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-3">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="21" y="39" as="offset" />
+              <Array as="points">
+                <mxPoint x="1068.51" y="821.25" />
+                <mxPoint x="1068.51" y="646.2" />
+                <mxPoint x="1068.51" y="567.73" />
+                <mxPoint x="972.38" y="474.3" />
+                <mxPoint x="972.38" y="419.3" />
+                <mxPoint x="972.38" y="340.06" />
+                <mxPoint x="972.38" y="277.06" />
+              </Array>
+              <mxPoint x="1068.51" y="911.58" as="sourcePoint" />
+              <mxPoint x="637.85" y="161" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="John eliminated" plantUmlId="t_25" plantUmlBaseStyle="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" plantUmlBaseValue="John eliminated" id="Krm4_EcxOV7AacwgtpUR-27">
+          <mxCell edge="1" parent="Krm4_EcxOV7AacwgtpUR-1" source="Krm4_EcxOV7AacwgtpUR-7" style="endArrow=block;endFill=1;strokeColor=#181818;fontColor=#000000;fontSize=13;html=1;rounded=0;verticalAlign=bottom;curved=0;endSize=6;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;" target="Krm4_EcxOV7AacwgtpUR-12">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="52" y="12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
